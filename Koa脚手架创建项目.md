@@ -14,6 +14,7 @@ npm install
 npm start
 
 ## 创建完成之后，项目结构如下所示：
+![](https://img-blog.csdnimg.cn/20181121093900289.png)
 ## 在这里插入图片描述
 ### 项目介绍：
 ### bin/www为配置文件，入口
